@@ -13,8 +13,12 @@ Getting Started with ESP32 + Arduino IDE + FreeRTOS
 
 ## 1.       Priority swap: Make TaskSerial priority 1 and TaskCompute priority 2. What changes do you observe in serial output regularity (jitter)?
 
-Before, the three lights blinks on a repiting pattern with the same 
+We are not able to see a diference in the output.
 
 ## 2.       Heavier CPU load: Increase the inner loop in TaskCompute from 50000 to 200000. Does the LED still blink at the same rhythm? Why?
 
+They seem to be blinking a little bit slower.
+
 ## 3.       Period vs. execution time: In TaskLED, change period to 200 ms while keeping ON time 150 ms. What is the duty cycle? What happens if ON time approaches the period?
+
+
